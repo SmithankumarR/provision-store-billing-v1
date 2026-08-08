@@ -32,7 +32,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${inter.variable} ${notoKannada.variable} ${jetbrainsMono.variable}`}>
-      <body class="bg-slate-50 text-slate-900 antialiased selection:bg-emerald-500 selection:text-white">
+      <body className="bg-slate-50 text-slate-900 antialiased selection:bg-emerald-500 selection:text-white">
         {children}
       </body>
     </html>
